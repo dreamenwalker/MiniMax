@@ -1,0 +1,20 @@
+# Only the example CSV is distributed.
+*.csv
+!/dataset/He3_B.csv
+/dataset/*
+!/dataset/He3_B.csv
+!/dataset/README.md
+/archive/
+/datasets/
+/data/
+/comparison/
+/generated/
+/results/
+/runs/
+/PAPER/
+/paper/
+/TAPPS/
+__pycache__/
+*.py[cod]
+.venv/
+.env
